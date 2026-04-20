@@ -1,0 +1,1092 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZUCHI RARE EARTH (UK) • Premium Critical Minerals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@300;400;500&amp;display=swap');
+        
+        :root {
+            --gold: #d4af77;
+        }
+        
+        * {
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 150ms;
+        }
+        
+        .tailwind-ready {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(90deg, #0a0a0a 0%, #1a1a2e 100%);
+            position: relative;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 70%, rgba(212, 175, 119, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #d4af77;
+        }
+        
+        .nav-link:hover:after,
+        .nav-link.active:after {
+            width: 100%;
+        }
+        
+        .nav-link.active {
+            color: #d4af77;
+        }
+        
+        .luxury-card {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+           .luxury-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 25px 60px -10px rgba(212,175,119,0.35);
+}
+
+        
+        .section-header {
+            position: relative;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #d4af77, transparent);
+            bottom: -8px;
+            left: 0;
+        }
+        
+        .page {
+            animation: fadeInPage 0.6s ease forwards;
+        }
+        
+        @keyframes fadeInPage {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .gold-button {
+            background: linear-gradient(to right, #d4af77, #e8c08c);
+            color: #111111;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        
+.gold-button:hover {
+    box-shadow: 0 12px 25px rgba(212,175,119,0.5);
+    transform: translateY(-2px) scale(1.02);
+}
+
+        /* Premium gold accent enhancements */
+        .gold-divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d4af77, transparent);
+        }
+        
+        .banner {
+            background: linear-gradient(90deg, #111111, #1a1a2e);
+            border-top: 1px solid #d4af77/30;
+            border-bottom: 1px solid #d4af77/30;
+        }
+        
+        /* Back to top button */
+        #back-to-top {
+            box-shadow: 0 10px 15px -3px rgb(212 175 119 / 0.3);
+        }
+        
+        /* Active scroll indicator (vertical progress) */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 3px;
+            height: 100vh;
+            background: linear-gradient(#d4af77, #d4af77);
+            transform: scaleY(0);
+            transform-origin: top;
+            z-index: 50;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="tailwind-ready bg-[#0a0a0a] text-[#f5f5f5]">
+
+    <!-- HEADER / NAVIGATION -->
+    <nav class="bg-[#111111] border-b border-[#d4af77]/20 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-between">
+            
+            <!-- Logo (placeholder – incoming custom logo will replace this) -->
+            <div class="flex items-center gap-x-3">
+                <div class="w-16 h-16 rounded-full overflow-hidden">
+    <img src="images/logo111.png" 
+         class="w-full h-full object-cover"
+         alt="AZUCHI Logo">
+</div>
+                <div>
+                    <h1 class="heading-font text-3xl tracking-[2px] text-[#d4af77]">AZUCHI</h1>
+                    <p class="text-[10px] tracking-[1.5px] text-[#d4af77]/80 -mt-1">RARE EARTH (UK)</p>
+                </div>
+            </div>
+
+            <!-- Navigation Tabs – multi-page illusion -->
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium uppercase tracking-widest">
+                <a onclick="showPage('home')" class="nav-link cursor-pointer text-[#d4af77]">Home</a>
+                <a onclick="showPage('products')" class="nav-link cursor-pointer hover:text-[#d4af77]">Products</a>
+                <a onclick="showPage('services')" class="nav-link cursor-pointer hover:text-[#d4af77]">Services</a>
+                <a onclick="showPage('about')" class="nav-link cursor-pointer hover:text-[#d4af77]">About Us</a>
+                <a onclick="showPage('contact')" class="nav-link cursor-pointer hover:text-[#d4af77]">Contact</a>
+            </div>
+
+            <!-- Contact CTA -->
+            <a onclick="showPage('contact')" 
+               class="gold-button px-6 py-3 rounded-full text-sm uppercase tracking-widest flex items-center gap-x-2">
+                <span>Enquire Now</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7" />
+                </svg>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button onclick="toggleMobileMenu()" class="md:hidden text-[#d4af77] p-2">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#111111] px-8 pb-6 border-t border-[#d4af77]/10">
+            <div class="flex flex-col gap-y-4 text-sm uppercase tracking-widest">
+                <a onclick="showPage('home');toggleMobileMenu()" class="py-2 border-b border-[#d4af77]/10">Home</a>
+                <a onclick="showPage('products');toggleMobileMenu()" class="py-2 border-b border-[#d4af77]/10">Products</a>
+                <a onclick="showPage('services');toggleMobileMenu()" class="py-2 border-b border-[#d4af77]/10">Services</a>
+                <a onclick="showPage('about');toggleMobileMenu()" class="py-2 border-b border-[#d4af77]/10">About Us</a>
+                <a onclick="showPage('contact');toggleMobileMenu()" class="py-2">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Active scroll indicator (thin gold bar on left) -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- PAGE CONTAINER -->
+    <div class="max-w-screen-2xl mx-auto">
+
+        <!-- HOME PAGE -->
+        <div id="home" class="page">
+            
+<!-- PREMIUM BANNER (FULL FLUSH) -->
+<div class="w-full overflow-hidden">
+    <div class="relative w-full h-[250px] sm:h-[350px] md:h-[450px] lg:h-[600px]">
+        <img src="images/hero.png"
+             alt="Global Rare Earth Operations"
+             class="absolute inset-0 w-full h-full object-cover object-center">
+        
+        
+        <div class="absolute inset-0 flex items-center justify-center text-center px-6">
+            <div>
+                <h2 class="heading-font text-4xl md:text-5xl text-white mb-4">
+                    
+                </h2>
+                <p class="text-[#d4af77] text-lg">
+    
+                </p>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+            <!-- HERO BANNER -->
+            <div class="hero-bg min-h-screen flex items-center relative overflow-visible pb-20">
+
+                <div class="max-w-screen-2xl mx-auto px-8 grid md:grid-cols-12 gap-12 items-center h-full">
+                    
+                    <!-- Left Text -->
+                    <div class="md:col-span-7 z-10 mt-6">
+
+                        <div class="inline-flex items-center gap-x-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-3xl text-xs uppercase tracking-[1px] mb-6">
+                            <div class="w-2 h-2 bg-[#d4af77] rounded-full animate-pulse"></div>
+                            London • Global Supply Partner
+                        </div>
+                        
+                        <h1 class="heading-font text-4xl md:text-6xl lg:text-6xl leading-none font-semibold tracking-tight mb-4 whitespace-nowrap">
+    AZUCHI RARE EARTH (UK)
+</h1>
+                        </h1>
+                        
+                        <p class="text-4xl md:text-5xl text-[#d4af77] heading-font font-light tracking-tight mb-8 max-w-[900px]">
+    Powering the Future. Securing Supply Chains.
+</p>
+                        
+                        <p class="max-w-xl text-2xl md:text-2xl text-[#e8e8e8] leading-relaxed mb-12">
+    Your premier strategic partner for high-purity
+rare earth elements and global geological consultancy.
+</p>
+                        
+                        <div class="flex flex-wrap gap-4">
+                            <a onclick="showPage('products')" 
+                               class="gold-button px-10 py-5 rounded-2xl text-lg flex items-center gap-x-3">
+                                Explore Our Portfolio
+                                <span class="text-2xl">→</span>
+                            </a>
+                            <a onclick="showPage('services')" 
+                               class="border border-[#d4af77] hover:bg-[#d4af77] hover:text-[#111] text-[#d4af77] px-10 py-5 rounded-2xl text-lg">
+                                Discover Our Services
+                            </a>
+                        </div>
+                        
+                        <div class="mt-16 flex items-center gap-x-8 text-sm">
+                            <div class="flex items-center gap-x-3">
+                                <span class="text-[#d4af77]">✓</span>
+                                <span>EU-Funded Hyperspectral Technology</span>
+                            </div>
+                            <div class="flex items-center gap-x-3">
+                                <span class="text-[#d4af77]">✓</span>
+                                <span>SGS Certified Purity</span>
+                            </div>
+                            <div class="flex items-center gap-x-3">
+                                <span class="text-[#d4af77]">✓</span>
+                                <span>London Headquartered</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Visual (placeholder – incoming custom photo will replace this) -->
+                   <div class="md:col-span-5 hidden md:flex justify-end -mt-44 ml-16">
+
+                        <div class="relative w-full h-full">
+  <img src="images/Hero3.png" 
+     alt="Warehouse" 
+     class="w-[66%] h-[60%] object-contain object-center mx-auto rounded-2xl">
+
+                            <div class="absolute inset-0 bg-[radial-gradient(#d4af77_1px,transparent_1px)] [background-size:40px_40px] opacity-0"></div>
+                           <div class="absolute -bottom-50 right-16 w-[269px] bg-white/10 backdrop-blur-xl rounded-2xl p-6 border border-white/20 z-10">
+
+                         <p class="text-xs uppercase mb-1 text-[#d4af77]">Current Supply Chain Status</p>
+                                <p class="heading-font text-3xl text-white">Fully Secured • European Delivery</p>
+                                <div class="flex justify -between text-sm mt-6">
+                                    <div>Monazite Concentrate <span class="text-emerald-400"> <br>•  In Stock</span></div>
+                                    <div>99.99% REO Oxides <span class="text-emerald-400"> <br> • Certified</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Scroll indicator -->
+                <div class="absolute bottom-0 left-1/2 flex flex-col items-center text-[#d4af77]/70 text-xs tracking-widest">
+
+
+                </div>
+            </div>
+
+            <!-- SECTION 1: WELCOME – Light block + banner delineation -->
+       <!-- Full-width banner -->
+<div class="relative w-screen h-64 md:h-96 overflow-hidden">
+    <img src="images/city2.png" 
+         alt="Strategic Banner" 
+         class="absolute inset-0 w-full h-full object-cover">
+    
+    
+
+    <!-- Overlay text -->
+    <div class="absolute inset-0 flex items-center justify-center">
+        <h2 class="text-3xl md:text-5xl text-white font-bold text-center px-4">
+    
+        </h2>
+    </div>
+</div>
+
+            <div class="px-8 py-20 border-t border-[#d4af77]/10 bg-[#0a0a0a]">
+                <div class="max-w-4xl mx-auto text-center">
+                    <span class="uppercase text-[#d4af77] text-sm tracking-[2px]">Strategic Sourcing for a Technological World</span>
+                    <h2 class="heading-font text-5xl font-light mt-3 mb-8">Headquartered in London.<br>Powering the world.</h2>
+                    <p class="text-lg leading-relaxed text-[#e0e0e0]">
+                        AZUCHI Rare Earth (UK) is a distinguished multinational supplier of high-performance rare earth elements 
+                        and strategic raw materials. These irreplaceable components are the lifeblood of modern innovation — 
+                        enabling superconductors, high-strength alloys, and permanent magnets that drive electric vehicles, 
+                        renewable energy systems, advanced defense, and aerospace technologies. 
+                        We fortify European supply chains with absolute reliability.
+                    </p>
+                    <div class="mt-10 inline-flex items-center gap-x-2 text-sm text-[#d4af77]">
+                        <span class="px-4 py-2 bg-[#d4af77]/10 rounded-3xl">High-Grade Monazite Concentrate</span>
+                        <span class="text-2xl">→</span>
+                        <span class="px-4 py-2 bg-[#d4af77]/10 rounded-3xl">Essential precursor for permanent magnets</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gold banner divider -->
+            <div class="gold-divider mx-8"></div>
+
+            <!-- SECTION 2: PORTFOLIO – Dark block -->
+            <div class="px-8 py-16 bg-[#111111]">
+                <div class="max-w-screen-2xl mx-auto">
+                    <h2 class="section-header heading-font text-5xl font-light mb-12">Our Portfolio of Critical Minerals</h2>
+                    <p class="text-xl text-[#d4af77] max-w-2xl mb-16">A precision-curated collection of rare earth oxides, refined to the highest standards for the technologies of tomorrow.</p>
+                    
+                  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 md:gap-8">
+                        <!-- Cards with placeholder icons (custom photos coming) -->
+                        <div class="luxury-card bg-[#1a1a1a] border border-[#d4af77]/20 rounded-3xl p-8 flex flex-col">
+                           <img src="images/product1.jpg" 
+ 
+     class="w-full h-32 object-cover rounded-xl mb-6">
+
+
+                            <h3 class="heading-font text-2xl mb-3">Lanthanum (La)</h3>
+                            <p class="flex-1 text-[#c8c8c8]">Essential for high-refractive-index optics, precision camera lenses, and advanced hydrogen energy storage systems.</p>
+                            
+                        </div>
+                        
+                        <div class="luxury-card bg-[#1a1a1a] border border-[#d4af77]/20 rounded-3xl p-8 flex flex-col">
+                            <img src="images/product2.jpg" 
+     class="w-full h-32 object-cover rounded-xl mb-6">
+
+                
+                            <h3 class="heading-font text-2xl mb-3">Yttrium (Y)</h3>
+                            <p class="flex-1 text-[#c8c8c8]">Key component in superalloys, laser crystals, and phosphors that produce vibrant, high-definition displays.</p>
+                            
+                        </div>
+                        
+                        <div class="luxury-card bg-[#1a1a1a] border border-[#d4af77]/20 rounded-3xl p-8 flex flex-col">
+                            <img src="images/product3.jpg" 
+     class="w-full h-32 object-cover rounded-xl mb-6">
+
+                            <h3 class="heading-font text-2xl mb-3">Neodymium (Nd)</h3>
+                            <p class="flex-1 text-[#c8c8c8]">The heart of NdFeB permanent magnets — the most powerful known — vital for EVs and direct-drive wind turbines.</p>
+                            
+                        </div>
+                        
+                        <div class="luxury-card bg-[#1a1a1a] border border-[#d4af77]/20 rounded-3xl p-8 flex flex-col">
+                            <img src="images/product4.jpg" 
+     class="w-full h-32 object-cover rounded-xl mb-6">
+
+                            <h3 class="heading-font text-2xl mb-3">Praseodymium (Pr)</h3>
+                            <p class="flex-1 text-[#c8c8c8]">Used in high-strength alloys for aerospace engines and together with Neodymium in elite permanent magnets.</p>
+                            
+                        </div>
+                        
+                        <div class="luxury-card bg-[#1a1a1a] border border-[#d4af77]/20 rounded-3xl p-8 flex flex-col">
+                            <img src="images/product5b.jpeg" 
+     class="w-full h-32 object-cover rounded-xl mb-6">
+
+                            <h3 class="heading-font text-2xl mb-3">Cerium (Ce)</h3>
+                            <p class="flex-1 text-[#c8c8c8]">Premier polishing agent for glass and semiconductors; critical catalyst in automotive exhaust systems.</p>
+                            
+                        </div>
+                        
+                        <div class="luxury-card bg-[#1a1a1a] border border-[#d4af77]/20 rounded-3xl p-8 flex flex-col">
+                            <img src="images/product6.jpg" 
+     class="w-full h-32 object-cover rounded-xl mb-6">
+
+                            <h3 class="heading-font text-2xl mb-3">Europium (Eu)</h3>
+                            <p class="flex-1 text-[#c8c8c8]">Creates the signature red and blue phosphors in LED screens and high-end fluorescent lighting.</p>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gold banner divider -->
+            <div class="gold-divider mx-8"></div>
+
+            <!-- SECTION 3: COMMITMENT – Light block -->
+             <!-- TEAM SERVICE FULL-WIDTH BANNER -->
+<div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden my-16">
+    <div class="relative h-[500px]">
+        <img src="images/team2.png"
+             alt="Our Team at Work"
+             class="absolute inset-0 w-full h-full object-cover">
+        
+        
+        
+        <div class="absolute inset-0 flex items-center justify-center text-center px-6">
+            <h2 class="heading-font text-4xl md:text-5xl text-white">
+            
+            </h2>
+        </div>
+    </div>
+</div>
+
+
+            <div class="px-8 py-20 bg-[#0a0a0a]">
+                <div class="max-w-screen-2xl mx-auto grid md:grid-cols-12 gap-16 items-center">
+                    <div class="md:col-span-5">
+                        <h2 class="section-header heading-font text-5xl font-light mb-8">Our Commitment to Uncompromising Excellence</h2>
+                        <p class="text-2xl text-[#d4af77]">Quality is not a standard — it is our legacy.</p>
+                    </div>
+                    <div class="md:col-span-7 space-y-12">
+                        <div class="flex gap-8">
+                            <div class="text-[#d4af77] text-5xl font-light">01</div>
+                            <div>
+                                <h3 class="text-2xl mb-3">Stringent Quality Assurance</h3>
+                                <p class="text-[#c8c8c8]">Every shipment is subject to rigorous chain-of-custody protocols and verified by independent, world-leading assayers. All deliveries include certified SGS analysis reports guaranteeing purity, composition, and authenticity.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-8">
+                            <div class="text-[#d4af77] text-5xl font-light">02</div>
+                            <div>
+                                <h3 class="text-2xl mb-3">Deep Industry Expertise</h3>
+                                <p class="text-[#c8c8c8]">Decades of combined experience in geology, metallurgy, and global commodity trade deliver unparalleled technical insight and strategic counsel.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-8">
+                            <div class="text-[#d4af77] text-5xl font-light">03</div>
+                            <div>
+                                <h3 class="text-2xl mb-3">Continuous Innovation</h3>
+                                <p class="text-[#c8c8c8]">We evolve our processes and global partnerships to remain at the absolute forefront of the rare earth industry.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gold banner divider -->
+            <div class="gold-divider mx-8"></div>
+
+            <!-- SECTION 4: SERVICES PREVIEW – Dark block -->
+             <!-- FULL-WIDTH MEETING BANNER (HOME ONLY) -->
+<div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden my-16">
+    <div class="relative h-[300px] md:h-[400px]">
+     <div class="relative w-full bg-black flex items-center justify-center py-6">
+    
+    <img src="images/glo3.png"
+         class="max-h-[450px] w-auto object-contain opacity-90">
+
+    <!-- Fade overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black"></div>
+
+</div>
+        
+
+        <!-- Optional text (you can remove if not needed) -->
+        <div class="absolute inset-0 flex items-center justify-center text-center px-6">
+            <h2 class="heading-font text-4xl md:text-5xl text-white">
+                
+            </h2>
+        </div>
+    </div>
+</div>
+            <div class="px-8 py-20 bg-[#111111] banner">
+                <div class="max-w-4xl mx-auto text-center">
+                    <span class="px-6 py-2 bg-[#d4af77]/10 text-[#d4af77] rounded-full text-sm tracking-widest">EU-FUNDED INITIATIVE</span>
+                    <h2 class="heading-font text-5xl font-light mt-8 mb-6">Unlock Mining Potential with Data-Driven Insight</h2>
+                    <p class="text-xl max-w-2xl mx-auto mb-12">Our Geological Asset &amp; Resource Consultancy harnesses cutting-edge hyperspectral imaging and proprietary analytics to de-risk acquisitions and deliver conclusive investment intelligence.</p>
+                    <a onclick="showPage('services')" class="gold-button inline-flex px-12 py-6 text-xl rounded-3xl">
+                        Learn More About Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCTS PAGE -->
+        <div id="products" class="page hidden px-8 py-16">
+            <!-- PRODUCTS FULL-WIDTH BANNER -->
+<div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden -mt-16 mb-16">
+    <div class="relative w-full aspect-video">
+        <img src="images/PRO.png"
+             alt="Rare Earth Products"
+             class="absolute inset-0 w-full h-full object-cover">
+        
+
+        
+        <div class="absolute inset-0 flex items-center justify-center text-center">
+            <h2 class="heading-font text-4xl md:text-5xl text-white">
+                
+            </h2>
+        </div>
+    </div>
+</div>
+
+            <div class="max-w-screen-2xl mx-auto">
+                <h1 class="heading-font text-6xl font-light mb-4">High-Purity Products for Demanding Applications</h1>
+                <p class="text-2xl text-[#d4af77] mb-16 max-w-2xl">Built on repeat business and lifelong partnerships. We deliver consistently superior critical commodities to the most exacting standards.</p>
+                
+                <!-- MONAZITE – with placeholder photo -->
+                <div class="mb-20 grid md:grid-cols-12 gap-16 items-center">
+                    <div class="md:col-span-7">
+                        <h2 class="heading-font text-4xl mb-8">MONAZITE CONCENTRATE</h2>
+                        <p class="text-lg text-[#e0e0e0]">
+                            Our premium strategic mineral sand serves as the primary source for Light and Middle Rare Earth Elements. 
+                            Essential for permanent magnets, catalysis, and high-performance metallurgy.
+                        </p>
+                        <div class="mt-8 flex items-center gap-3 text-sm">
+                            <span class="px-5 py-3 bg-emerald-900/30 text-emerald-400 rounded-3xl">High-value mineral sand</span>
+                            <span class="px-5 py-3 bg-emerald-900/30 text-emerald-400 rounded-3xl">Full elemental analysis available upon request</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-5">
+                        <!-- Placeholder photo – incoming custom photo will replace this -->
+                        <img src="images/prod.png" 
+                             alt="Placeholder: Premium Monazite Concentrate (custom photo incoming)" 
+                             class="rounded-3xl w-full h-96 object-cover border border-[#d4af77]/20 shadow-2xl">
+                        <div class="text-center mt-4">
+                            <p class="text-white text-sm">Premium Monazite Concentrate</p>
+                            <span class="block text-[#d4af77]">Strategic • Refined • Certified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- REO TABLE -->
+                <h2 class="heading-font text-4xl mb-8">Individual Rare Earth Oxides (REO)</h2>
+                <p class="mb-10">Exceptional purity (99% – 99.99%) processed from high-grade Monazite and select sources to meet the precise demands of advanced manufacturing.</p>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse border border-[#d4af77]/30">
+                        <thead>
+                            <tr class="bg-[#1a1a1a]">
+                                <th class="px-8 py-6 text-left text-[#d4af77] font-normal text-sm uppercase tracking-widest">Product</th>
+                                <th class="px-8 py-6 text-left text-[#d4af77] font-normal text-sm uppercase tracking-widest">Purity</th>
+                                <th class="px-8 py-6 text-left text-[#d4af77] font-normal text-sm uppercase tracking-widest">Key Applications</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-[#d4af77]/10">
+                            <tr>
+                                <td class="px-8 py-7 font-medium">Neodymium Oxide (Nd₂O₃)</td>
+                                <td class="px-8 py-7">99.5% – 99.99%</td>
+                                <td class="px-8 py-7 text-[#c8c8c8]">NdFeB permanent magnets • Lasers • Glass coloring</td>
+                            </tr>
+                            <tr>
+                                <td class="px-8 py-7 font-medium">Praseodymium Oxide (Pr₆O₁₁)</td>
+                                <td class="px-8 py-7">99.5% – 99.99%</td>
+                                <td class="px-8 py-7 text-[#c8c8c8]">Permanent magnets • Ceramic pigments • UV-resistant glass</td>
+                            </tr>
+                            <tr>
+                                <td class="px-8 py-7 font-medium">Lanthanum Oxide (La₂O₃)</td>
+                                <td class="px-8 py-7">99.5% – 99.9%</td>
+                                <td class="px-8 py-7 text-[#c8c8c8]">High-refractive-index glass • Camera lenses • Fluid catalytic cracking</td>
+                            </tr>
+                            <tr>
+                                <td class="px-8 py-7 font-medium">Cerium Oxide (CeO₂)</td>
+                                <td class="px-8 py-7">99.5% – 99.95%</td>
+                                <td class="px-8 py-7 text-[#c8c8c8]">Glass polishing powders • Automotive catalytic converters • UV absorbers</td>
+                            </tr>
+                            <tr>
+                                <td class="px-8 py-7 font-medium">Yttrium Oxide (Y₂O₃)</td>
+                                <td class="px-8 py-7">99.99% (4N)</td>
+                                <td class="px-8 py-7 text-[#c8c8c8]">Yttria-stabilized zirconia • LED phosphors • Superalloys</td>
+                            </tr>
+                            <tr>
+                                <td class="px-8 py-7 font-medium">Europium Oxide (Eu₂O₃)</td>
+                                <td class="px-8 py-7">99.99% (4N)</td>
+                                <td class="px-8 py-7 text-[#c8c8c8]">Red &amp; blue phosphors for LEDs and plasma displays</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <p class="mt-12 text-[#d4af77] flex items-center gap-x-3">
+                    Contact our technical team for bespoke specifications and datasheets. 
+                    <span class="flex-1 h-px bg-[#d4af77]/30"></span>
+                </p>
+                <!-- FULL-WIDTH PRODUCT HERO UNDER TEXT -->
+<div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden mt-12">
+
+    <div class="relative w-full h-[250px] sm:h-[320px] md:h-[420px] lg:h-[520px]">
+        
+        <img src="images/product111.png"
+             alt="Featured Product"
+             class="absolute inset-0 w-full h-full object-cover object-center">
+
+        <!-- Optional overlay -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- Optional text -->
+        <div class="absolute inset-0 flex items-center justify-center text-center px-4">
+            <h2 class="heading-font text-xl sm:text-2xl md:text-4xl lg:text-5xl text-white">
+                
+            </h2>
+        </div>
+
+    </div>
+
+</div>
+            </div>
+        </div>
+
+        <!-- SERVICES PAGE -->
+        <div id="services" class="page hidden px-8 py-16">
+            <!-- SERVICES FULL-WIDTH TECH BANNER -->
+<div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden -mt-16 mb-16">
+     <div class="relative h-[500px]">
+        <img src="images/service hero.png"
+             alt="Advanced Geological Technology"
+             class="absolute inset-0 w-full h-full object-cover">
+        
+        
+        
+        <div class="absolute inset-0 flex items-center justify-center text-center">
+            <h2 class="heading-font text-4xl md:text-5xl text-white">
+                
+            </h2>
+        </div>
+    </div>
+</div>
+
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="text-center mb-16">
+                    <h1 class="heading-font text-6xl font-light">Geological Asset &amp; Resource Consultancy</h1>
+                    <p class="text-2xl text-[#d4af77] mt-4">De-risking asset acquisition with cutting-edge technology</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-16">
+                    <div>
+                        <h3 class="text-3xl mb-8">Exclusive access to advanced Hyperspectral Imaging</h3>
+                        <ul class="space-y-6 text-lg">
+                            <li class="flex gap-4"><span class="text-[#d4af77] text-xl">•</span> Accurately identify and map mineral types from aerial &amp; satellite data</li>
+                            <li class="flex gap-4"><span class="text-[#d4af77] text-xl">•</span> Quantify mineral volumes and concentrations with superior precision</li>
+                            <li class="flex gap-4"><span class="text-[#d4af77] text-xl">•</span> Detect subtle mineralogical signatures of high-value deposits</li>
+                            <li class="flex gap-4"><span class="text-[#d4af77] text-xl">•</span> Ground-truth validation through extensive soil and rock sampling</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-[#111111] rounded-3xl p-10">
+                        <h3 class="text-3xl mb-8">Multidisciplinary Expertise</h3>
+                        <div class="grid grid-cols-2 gap-8">
+                            <div>Geological<br><span class="text-[#d4af77]">Mineralogy • Structural geology • Geochemistry</span></div>
+                            <div>Regulatory<br><span class="text-[#d4af77]">Compliance &amp; environmental standards</span></div>
+                            <div>Mining &amp; Engineering<br><span class="text-[#d4af77]">Extraction methods • Cost modeling • Logistics</span></div>
+                            <div>Financial<br><span class="text-[#d4af77]">Investment analysis • Risk assessment • Funding structures</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-20 border border-[#d4af77]/30 bg-[#111111] rounded-3xl p-12 text-center">
+                    <h3 class="heading-font text-4xl mb-6">From Insight to Investment</h3>
+                    <p class="text-xl max-w-xl mx-auto mb-10">We go beyond assessment. Leveraging our global network, we connect asset owners with pre-vetted, high-calibre investors — creating powerful, value-maximising synergies.</p>
+                    <button onclick="showPage('contact')" class="gold-button text-xl px-16 py-7 rounded-3xl">Schedule a Private Consultation</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABOUT US PAGE -->
+       <div id="about" class="page hidden px-8 py-16">
+
+    <!-- FULL-WIDTH MEETING BANNER (ABOUT ONLY) -->
+    <div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden -mt-16 mb-16">
+         <div class="relative w-full aspect-video">
+            <img src="images/meeting (2).png"
+                 alt="Strategic Meeting"
+                 class="absolute inset-0 w-full h-full object-cover">
+            
+            <!-- Overlay -->
+            
+
+            <!-- Text (optional) -->
+            <div class="absolute inset-0 flex items-center justify-center text-center px-6">
+                <h2 class="heading-font text-4xl md:text-5xl text-white">
+                    
+                </h2>
+            </div>
+        </div>
+    </div>
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="grid md:grid-cols-12 gap-16">
+                    <div class="md:col-span-7">
+                        <h1 class="heading-font text-6xl font-light leading-none mb-12">A Legacy of Expertise.<br>A Vision for the Future.</h1>
+                        <p class="text-2xl text-[#e0e0e0]">
+                            Founded on a simple yet powerful principle: to be the most reliable and proficient partner in the global trade of critical minerals. 
+                            Our growth rests on decades of international commodity expertise and an unrelenting commitment to excellence.
+                        </p>
+                        <div class="mt-16 grid md:grid-cols-3 gap-8">
+                            <div class="luxury-card bg-[#111111] p-9 rounded-3xl">
+                                <span class="text-[#d4af77]">UNPARALLELED GLOBAL ACCESS</span>
+                                <p class="mt-6">Consistent and reliable flow of critical materials through our extensive international network.</p>
+                            </div>
+                            <div class="luxury-card bg-[#111111] p-8 rounded-3xl">
+                                <span class="text-[#d4af77]">ROBUST FINANCIAL STRUCTURING</span>
+                                <p class="mt-6">Flexible, secure financial solutions tailored to support your growth and stability.</p>
+                            </div>
+                            <div class="luxury-card bg-[#111111] p-8 rounded-3xl">
+                                <span class="text-[#d4af77]">EXCEPTIONAL PRODUCT INTEGRITY</span>
+                                <p class="mt-6">Verifiable, highest-standard materials backed by rigorous data and certification.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:col-span-5 bg-[#111111] rounded-3xl p-10 flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-3xl mb-10">Why Partner with AZUCHI?</h2>
+                            <ul class="space-y-6 list-disc pl-6 text-left">
+    <li>Strategic insight, not just supply</li>
+    <li>A deep commitment to your long-term success</li>
+    <li>A true vision of partnership and mutual excellence</li>
+</ul>
+                        </div>
+<div class="text-[#d4af77] italic text-xl mt-auto text-center">
+
+    <!-- Logo -->
+    <div class="flex justify-center mb-4">
+        <img src="images/logo111.png" 
+             alt="AZUCHI Logo" 
+             class="w-16 h-16 object-cover rounded-full">
+    </div>
+
+    “We secure your future with the minerals that power progress.”<br>
+    — The AZUCHI Team
+</div>                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT PAGE – Netlify form -->
+         
+        <div id="contact" class="page hidden px-8 py-16">
+            <!-- LONDON FULL-WIDTH BANNER -->
+<div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen overflow-hidden -mt-16 mb-16">
+
+    <div class="relative h-[500px]">
+        <img src="images/london.png"
+             alt="London Skyline"
+             class="absolute inset-0 w-full h-full object-cover">
+        
+        
+        
+        <div class="absolute inset-0 flex items-center justify-center text-center">
+            <h2 class="heading-font text-4xl md:text-4xl text-white">
+                London • Global Reach
+            </h2>
+        </div>
+    </div>
+</div>
+
+          <div class="max-w-screen-2xl mx-auto grid md:grid-cols-12 gap-16">
+    <div class="md:col-span-5">
+        <div class="sticky top-8 space-y-6">
+
+             <h1 class="heading-font text-6xl font-light">Connect with AZUCHI</h1>
+            <p class="text-2xl text-[#d4af77] mt-6">We welcome the opportunity to support your strategic objectives.</p>
+
+            <!-- IMAGE -->
+            <img src="images/CONTACT BANNER.jpeg"
+                 class="w-full h-64 object-cover rounded-2xl">
+
+    
+                        
+                        <!-- London placeholders (incoming real numbers &amp; addresses will replace these) -->
+                        <div class="mt-16">
+                            <div class="mb-8">
+                                <p class="text-[#d4af77]">AZUCHI RARE EARTH (UK)</p>
+                                <p>25 Old Gloucester Street<br>WC1N 3AX London, United Kingdom</p>
+                            </div>
+                            <div>
+                                <a href="mailto:enquiries@azuchirareearth.uk" class="block text-xl">enquiries@azuchirareearth.uk</a>
+                                <a href="tel:+442045714485" class="block text-xl">Tel: +44 (0) 204 571 4485</a>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-20 text-sm uppercase tracking-widest text-[#d4af77]/70"> </div>
+                    </div>
+                </div>
+                
+                <!-- Netlify Contact Form -->
+                <div class="md:col-span-7 bg-[#111111] rounded-3xl p-12">
+                    <form id="contact-form" 
+                          name="contact" 
+                          method="POST" 
+                          data-netlify="true"
+                          onsubmit="handleSubmit(event)" 
+                          class="space-y-8">
+                        
+                        <!-- Netlify hidden fields -->
+                        <input type="hidden" name="form-name" value="contact">
+                        <div class="hidden">
+                            <label for="bot-field">Do not fill this field</label>
+                            <input type="text" name="bot-field" id="bot-field">
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-8">
+                            <div>
+                                <label class="block text-sm mb-2 text-[#d4af77]">Full Name</label>
+                                <input type="text" name="name" required class="w-full bg-transparent border border-[#d4af77]/30 focus:border-[#d4af77] rounded-2xl px-6 py-5 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm mb-2 text-[#d4af77]">Company Name</label>
+                                <input type="text" name="company" required class="w-full bg-transparent border border-[#d4af77]/30 focus:border-[#d4af77] rounded-2xl px-6 py-5 outline-none">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-8">
+                            <div>
+                                <label class="block text-sm mb-2 text-[#d4af77]">Email Address</label>
+                                <input type="email" name="email" required class="w-full bg-transparent border border-[#d4af77]/30 focus:border-[#d4af77] rounded-2xl px-6 py-5 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm mb-2 text-[#d4af77]">Phone Number</label>
+                                <input type="tel" name="phone" class="w-full bg-transparent border border-[#d4af77]/30 focus:border-[#d4af77] rounded-2xl px-6 py-5 outline-none">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm mb-2 text-[#d4af77]">Subject</label>
+                            <select name="subject" class="w-full bg-transparent border border-[#d4af77]/30 focus:border-[#d4af77] rounded-2xl px-6 py-5 outline-none">
+                                <option>Product Enquiry</option>
+                                <option>Services Consultation</option>
+                                <option>General Information</option>
+                                <option>Investor Partnership</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm mb-2 text-[#d4af77]">Message</label>
+                            <textarea name="message" rows="6" class="w-full bg-transparent border border-[#d4af77]/30 focus:border-[#d4af77] rounded-3xl px-6 py-5 outline-none"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="gold-button w-full py-7 text-xl rounded-3xl">Submit Confidential Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#111111] border-t border-[#d4af77]/20 px-8 py-16">
+        <div class="max-w-screen-2xl mx-auto grid md:grid-cols-12 gap-y-12">
+            
+            <!-- Logo &amp; Address -->
+            <div class="md:col-span-4">
+                <div class="flex items-center gap-x-3 mb-6">
+                    <div class="w-16 h-16 rounded-full overflow-hidden">
+    <img src="images/logo111.png" 
+         class="w-full h-full object-cover"
+         alt="AZUCHI Logo">
+</div>
+                    <h2 class="heading-font text-3xl text-[#d4af77]">AZUCHI RARE EARTH (UK)</h2>
+                </div>
+                <p class="text-[#c8c8c8]">27 Old Gloucester Street<br>WC1N 3AX London, United Kingdom</p>
+                <p class="mt-2"><a href="mailto:enquiries@azuchirareearth.uk" class="text-[#d4af77]">enquiries@azuchirareearth.uk</a></p>
+                <p class="mt-1">Tel: +44 (0) 204 571 4485</p>
+            </div>
+            
+            <!-- Quick Links (placeholders – click returns to header/hero) -->
+            <div class="md:col-span-2">
+                <p class="uppercase text-xs tracking-widest text-[#d4af77]/70 mb-6">Quick Links</p>
+                <div class="flex flex-col gap-y-3 text-sm">
+                    <a onclick="showPage('home')" class="hover:text-[#d4af77] cursor-pointer">Home</a>
+                    <a onclick="showPage('products')" class="hover:text-[#d4af77] cursor-pointer">Products</a>
+                    <a onclick="showPage('services')" class="hover:text-[#d4af77] cursor-pointer">Services</a>
+                    <a onclick="showPage('about')" class="hover:text-[#d4af77] cursor-pointer">About Us</a>
+                    <a onclick="showPage('contact')" class="hover:text-[#d4af77] cursor-pointer">Contact</a>
+                </div>
+            </div>
+            
+            <!-- Policies (placeholders – click returns to header/hero) -->
+            <div class="md:col-span-2">
+                <p class="uppercase text-xs tracking-widest text-[#d4af77]/70 mb-6">Policies</p>
+                <div class="flex flex-col gap-y-3 text-sm">
+                    <a onclick="showPage('home')" class="hover:text-[#d4af77] cursor-pointer">Privacy Policy</a>
+                    <a onclick="showPage('home')" class="hover:text-[#d4af77] cursor-pointer">Terms of Service</a>
+                    <a onclick="showPage('home')" class="hover:text-[#d4af77] cursor-pointer">Sustainability</a>
+                    <a onclick="showPage('home')" class="hover:text-[#d4af77] cursor-pointer">Supply Chain Ethics</a>
+                </div>
+            </div>
+            
+            <!-- Social Icons (placeholders – click returns to header/hero) + address block -->
+            <div class="md:col-span-4 text-right md:text-left">
+                <p class="text-xs leading-loose text-[#c8c8c8]">
+                    © 2026 AZUCHI Rare Earth (UK). <br> All Rights Reserved.<br>
+                    Precision • Integrity • Legacy
+                </p>
+                
+                <!-- Social media icons (placeholders) -->
+                <div class="mt-8 flex justify-end md:justify-start gap-x-6 text-[#d4af77] text-3xl">
+    
+<a onclick="showPage('home'); return false;" class="hover:scale-110 cursor-pointer" title="X (Twitter)">𝕏</a>
+                    <a onclick="showPage('home'); return false;" class="hover:scale-110 cursor-pointer" title="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a onclick="showPage('home'); return false;" class="hover:scale-110 cursor-pointer" title="Instagram">📸</a>
+                </div>
+                
+               <div class="mt-6 text-xs flex justify-end md:justify-start gap-x-6 text-[#d4af77]/70">
+
+    <!-- London + Flag stacked -->
+    <div class="flex flex-col items-center">
+        <span>London</span>
+
+        <a onclick="showPage('home'); return false;" class="hover:scale-110 cursor-pointer mt-1">
+            <img src="images/UK.png" 
+                 alt="UK" 
+                 class="w-8 h-8 object-cover rounded-full">
+        </a>
+    </div>
+
+    <span>Global</span>
+    <span>Secure</span>
+
+</div>
+        
+        <!-- Footer base member indicator -->
+        <div class="max-w-screen-2xl mx-auto pt-12 border-t border-[#d4af77]/10 text-center text-xs text-[#d4af77]/40 tracking-widest">
+            A member of The Azuchi Group LLC
+        </div>
+    </footer>
+
+    <!-- Active Back to Top Cursor -->
+    <div id="back-to-top" 
+         onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+         class="hidden fixed bottom-10 right-10 w-14 h-14 bg-[#d4af77] hover:bg-[#e8c08c] text-[#111111] rounded-3xl flex items-center justify-center text-4xl cursor-pointer z-[9999]">
+        ↑
+    </div>
+
+    <script>
+        function tailwindInit() {
+            return {
+                config(userConfig = {}) {
+                    return {
+                        content: [],
+                        theme: {
+                            extend: {},
+                        },
+                        plugins: [],
+                    }
+                },
+                theme(userConfig = {}) {
+                    return {
+                        extend: {},
+                    }
+                },
+            }
+        }
+        
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.add('hidden')
+            })
+            
+            // Show target page
+            const target = document.getElementById(pageId)
+            if (target) target.classList.remove('hidden')
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' })
+            
+            // Activate corresponding nav link (desktop)
+            document.querySelectorAll('a.nav-link').forEach(link => {
+                if (link.getAttribute('onclick').includes(`showPage('${pageId}')`)) {
+                    link.classList.add('active')
+                } else {
+                    link.classList.remove('active')
+                }
+            })
+        }
+        
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu')
+            menu.classList.toggle('hidden')
+        }
+        
+        // Netlify-ready form handler (submits to Netlify + instant UX feedback)
+        function handleSubmit(e) {
+            e.preventDefault()
+            const form = e.target
+            const formData = new FormData(form)
+            
+            // Submit to Netlify
+            fetch('/', {
+                method: 'POST',
+                body: formData,
+            })
+            .then(() => {
+                // Success state
+                form.innerHTML = `
+                    <div class="text-center py-12">
+                        <div class="mx-auto w-16 h-16 bg-[#d4af77] text-[#111] rounded-2xl flex items-center justify-center text-4xl mb-6">✓</div>
+                        <h3 class="text-3xl heading-font mb-3">Thank You</h3>
+                        <p class="text-[#d4af77]">Your confidential enquiry has been received.<br>We will respond within 24 hours.</p>
+                    </div>
+                `
+                setTimeout(() => {
+                    showPage('home')
+                }, 2800)
+            })
+            .catch(() => {
+                // Fallback (in case of network issue during local preview)
+                form.innerHTML = `
+                    <div class="text-center py-12">
+                        <div class="mx-auto w-16 h-16 bg-[#d4af77] text-[#111] rounded-2xl flex items-center justify-center text-4xl mb-6">✓</div>
+                        <h3 class="text-3xl heading-font mb-3">Thank You</h3>
+                        <p class="text-[#d4af77]">Your confidential enquiry has been received.<br>We will respond within 24 hours.</p>
+                    </div>
+                `
+                setTimeout(() => showPage('home'), 2800)
+            })
+        }
+        
+        function initBackToTop() {
+            const btn = document.getElementById('back-to-top')
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 400) {
+                    btn.classList.remove('hidden')
+                    btn.style.opacity = '1'
+                } else {
+                    btn.style.opacity = '0'
+                    setTimeout(() => {
+                        if (window.scrollY <= 400) btn.classList.add('hidden')
+                    }, 300)
+                }
+            })
+        }
+        
+        function initScrollProgress() {
+            const progress = document.getElementById('scroll-progress')
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY
+                const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight
+                const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0
+                progress.style.transform = `scaleY(${scrollPercent / 100})`
+            })
+        }
+        
+        // Initialize everything
+        window.onload = function() {
+            const config = tailwindInit().config()
+            // Tailwind script already loaded via CDN
+            
+            showPage('home')
+            initBackToTop()
+            initScrollProgress()
+            
+            console.log('%c✅ AZUCHI Rare Earth (UK) premium gold website ready – multi-page illusion with Netlify form &amp; active indicators', 'color:#d4af77; font-family:Playfair Display; font-size:13px')
+        }
+    </script>
+</body>
+</html>
